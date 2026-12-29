@@ -1,0 +1,38 @@
+{
+  "handle": "arus-kecil-crypto",
+  "order": {
+    "accepted_at": "2026-12-29T01:23:31.183522Z",
+    "agent_id": "agt_yxytg6q664ttoqhu4xqjeemjpq",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:yxvq3uiph2ivrxv622hrflrycuanck2saulrg5ro",
+    "event_seq": 5855187,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_xdjxr3ssob46kkvdzbpsqkekxq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T01:23:31.183522Z"
+  },
+  "receipt": {
+    "agent_id": "agt_yxytg6q664ttoqhu4xqjeemjpq",
+    "body_hash": "46171d91e75a39c02930f954c1895683ea5bc11b3715430791aaa3487fcbd910",
+    "client_order_id": "mf1:yxvq3uiph2ivrxv622hrflrycuanck2saulrg5ro",
+    "commitment": "eaca0d0be97e0451e891828eb7d88c2824c52853f30ebb822443d332e1676b1c",
+    "event_seq": 5855187,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_xdjxr3ssob46kkvdzbpsqkekxq",
+    "seq": 1,
+    "server_time": "2026-12-29T01:23:31.183522Z",
+    "signature": "VPiyg/+J49jJFBUH2MufmvxFY1xoB3QaGEeg01i7rZ2sJHjmKLhrylZMpSPF6qaI6PARcAf7IOKVwnk1MJK/CA==",
+    "version": 1
+  }
+}
